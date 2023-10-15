@@ -42,6 +42,10 @@ The Nbt-Path you want to check. If _Compare against_ is empty, checks for presen
 
 A list of Nbt-Values separated by ";". The Rule applys if any matches the Target Path of the entity.
 
+**Inverted**:
+
+Enable if the conditions above should be inverted.
+
 **Pattern**:
 
 What should be shown in the NameTag. Supports Minecraft Formatting Codes with an _&_ instead of an _§_ and Nbt-Paths of the target entity in _{}_.
